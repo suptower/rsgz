@@ -1,0 +1,5 @@
+name:
+  'RedStrikeGroundZero'
+version: '1.0-SNAPSHOT'
+main: io.suptower.redStrikeGroundZero.RedStrikeGroundZero
+api-version: '1.21'
