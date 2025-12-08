@@ -1,13 +1,23 @@
 package io.suptower.redStrikeGroundZero;
 
+import io.suptower.redStrikeGroundZero.game.GameManager;
+import io.suptower.redStrikeGroundZero.players.PlayerManager;
+import io.suptower.redStrikeGroundZero.world.WorldManager;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class RedStrikeGroundZero extends JavaPlugin {
+    private static RedStrikeGroundZero instance;
+    private GameManager gameManager;
+    private PlayerManager playerManager;
+    private WorldManager worldManager;
 
     @Override
     public void onEnable() {
         // Plugin startup logic
-        getLogger().info("[RedStrikeGroundZero] Plugin has been enabled!");
+        instance = this;
+        this.gameManager = new GameManager(this);
+        this.playerManager = new PlayerManager();
+        this.worldManager = new WorldManager(this);
 
     }
 
@@ -15,5 +25,13 @@ public final class RedStrikeGroundZero extends JavaPlugin {
     public void onDisable() {
         // Plugin shutdown logic
         getLogger().info("[RedStrikeGroundZero] Plugin has been disabled!");
+    }
+
+    public static RedStrikeGroundZero getInstance() {
+        return instance;
+    }
+
+    public GameManager getGameManager() {
+        return gameManager;
     }
 }

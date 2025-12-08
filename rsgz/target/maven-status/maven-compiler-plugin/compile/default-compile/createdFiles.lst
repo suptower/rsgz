@@ -1,1 +1,8 @@
+io\suptower\redStrikeGroundZero\players\PlayerManager.class
+io\suptower\redStrikeGroundZero\commands\StartCommand.class
+io\suptower\redStrikeGroundZero\game\GameState$GamePhase.class
 io\suptower\redStrikeGroundZero\RedStrikeGroundZero.class
+io\suptower\redStrikeGroundZero\util\Log.class
+io\suptower\redStrikeGroundZero\game\GameManager.class
+io\suptower\redStrikeGroundZero\game\GameState.class
+io\suptower\redStrikeGroundZero\world\WorldManager.class
