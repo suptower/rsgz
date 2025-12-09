@@ -1,6 +1,7 @@
 package io.suptower.redStrikeGroundZero;
 
 import io.suptower.redStrikeGroundZero.game.GameManager;
+import io.suptower.redStrikeGroundZero.listener.EntityListener;
 import io.suptower.redStrikeGroundZero.players.PlayerManager;
 import io.suptower.redStrikeGroundZero.world.WorldManager;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -18,6 +19,8 @@ public final class RedStrikeGroundZero extends JavaPlugin {
         this.gameManager = new GameManager(this);
         this.playerManager = new PlayerManager();
         this.worldManager = new WorldManager(this);
+
+        getServer().getPluginManager().registerEvents(new EntityListener(), this);
 
     }
 

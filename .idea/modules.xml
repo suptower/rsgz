@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/rsgz.iml" filepath="$PROJECT_DIR$/.idea/rsgz.iml" />
+      <module fileurl="file://$PROJECT_DIR$/rsgz/rsgz.iml" filepath="$PROJECT_DIR$/rsgz/rsgz.iml" />
     </modules>
   </component>
 </project>
