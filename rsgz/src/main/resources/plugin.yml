@@ -1,5 +1,16 @@
 name:
   'RedStrikeGroundZero'
-version: '1.0-SNAPSHOT'
+version: '1.0.0'
 main: io.suptower.redStrikeGroundZero.RedStrikeGroundZero
 api-version: '1.21'
+description: 'Plugin for Red Strike: Ground Zero'
+author: 'suptower'
+website: 'https://github.com/suptower/rsgz'
+prefix: 'RS:GZ'
+commands:
+  rsgz-cow:
+    description: "Spawn an exploding cow"
+    usage: "/rsgz-cow [baby]"
+    aliases: [rsgz-spawn-cow]
+    permission: rsgz.command.cow
+    permission-message: "You do not have permission to use this command"
